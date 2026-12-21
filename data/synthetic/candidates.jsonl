@@ -1,0 +1,300 @@
+{"candidate_id": "C001", "city": "Karachi", "raw_skills": ["python ", "Python", "NodeJS", "Node.js", "Excel", "Docker"], "resume_text": "Candidate with experience in python , Python, NodeJS, Node.js, Excel, Docker.", "years_exp": 3}
+{"candidate_id": "C002", "city": "Karachi", "raw_skills": ["python ", "Java", "React", "Python", "Excel"], "resume_text": "Candidate with experience in python , Java, React, Python, Excel.", "years_exp": 0}
+{"candidate_id": "C003", "city": "Lahore", "raw_skills": ["Java", "Python", "Excel", "Node.js", "React"], "resume_text": "Candidate with experience in Java, Python, Excel, Node.js, React.", "years_exp": 1}
+{"candidate_id": "C004", "city": "Islamabad", "raw_skills": ["Python", "JavaScript", "React"], "resume_text": "Candidate with experience in Python, JavaScript, React.", "years_exp": 1}
+{"candidate_id": "C005", "city": "Karachi", "raw_skills": ["SQL", "python "], "resume_text": "Candidate with experience in SQL, python .", "years_exp": 1}
+{"candidate_id": "C006", "city": "Karachi", "raw_skills": ["SQL", "Java", "NodeJS"], "resume_text": "Candidate with experience in SQL, Java, NodeJS.", "years_exp": 3}
+{"candidate_id": "C007", "city": "Islamabad", "raw_skills": ["python ", "React", "Docker", "Excel", "NodeJS"], "resume_text": "Candidate with experience in python , React, Docker, Excel, NodeJS.", "years_exp": 2}
+{"candidate_id": "C008", "city": "Lahore", "raw_skills": ["python ", "Python", "Node.js", "NodeJS", "Docker", "React"], "resume_text": "Candidate with experience in python , Python, Node.js, NodeJS, Docker, React.", "years_exp": 5}
+{"candidate_id": "C009", "city": "Islamabad", "raw_skills": ["NodeJS", "Machine Learning", "SQL", "JavaScript"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, SQL, JavaScript.", "years_exp": 1}
+{"candidate_id": "C010", "city": "Peshawar", "raw_skills": ["NodeJS", "AWS", "python ", "JavaScript", "Node.js", "Java"], "resume_text": "Candidate with experience in NodeJS, AWS, python , JavaScript, Node.js, Java.", "years_exp": 1}
+{"candidate_id": "C011", "city": "Karachi", "raw_skills": ["Docker", "Excel", "Node.js", "SQL", "Python", "python "], "resume_text": "Candidate with experience in Docker, Excel, Node.js, SQL, Python, python .", "years_exp": 5}
+{"candidate_id": "C012", "city": "Lahore", "raw_skills": ["NodeJS", "python ", "Node.js", "SQL"], "resume_text": "Candidate with experience in NodeJS, python , Node.js, SQL.", "years_exp": 3}
+{"candidate_id": "C013", "city": "Lahore", "raw_skills": ["AWS", "Machine Learning", "JavaScript", "NodeJS"], "resume_text": "Candidate with experience in AWS, Machine Learning, JavaScript, NodeJS.", "years_exp": 0}
+{"candidate_id": "C014", "city": "Islamabad", "raw_skills": ["Excel", "NodeJS", "Java", "React", "Docker"], "resume_text": "Candidate with experience in Excel, NodeJS, Java, React, Docker.", "years_exp": 0}
+{"candidate_id": "C015", "city": "Karachi", "raw_skills": ["Excel", "Machine Learning"], "resume_text": "Candidate with experience in Excel, Machine Learning.", "years_exp": 3}
+{"candidate_id": "C016", "city": "Lahore", "raw_skills": ["JavaScript"], "resume_text": "Candidate with experience in JavaScript.", "years_exp": 3}
+{"candidate_id": "C017", "city": "Peshawar", "raw_skills": ["Java", "python ", "React", "Docker"], "resume_text": "Candidate with experience in Java, python , React, Docker.", "years_exp": 2}
+{"candidate_id": "C018", "city": "Islamabad", "raw_skills": ["Python", "AWS", "python ", "Excel", "NodeJS"], "resume_text": "Candidate with experience in Python, AWS, python , Excel, NodeJS.", "years_exp": 0}
+{"candidate_id": "C019", "city": "Lahore", "raw_skills": ["JavaScript", "Machine Learning", "Python", "NodeJS"], "resume_text": "Candidate with experience in JavaScript, Machine Learning, Python, NodeJS.", "years_exp": 2}
+{"candidate_id": "C020", "city": "Islamabad", "raw_skills": ["AWS"], "resume_text": "Candidate with experience in AWS.", "years_exp": 5}
+{"candidate_id": "C021", "city": "Karachi", "raw_skills": ["Java", "Node.js", "JavaScript", "SQL", "Docker"], "resume_text": "Candidate with experience in Java, Node.js, JavaScript, SQL, Docker.", "years_exp": 2}
+{"candidate_id": "C022", "city": "Lahore", "raw_skills": ["Python", "python ", "SQL", "NodeJS"], "resume_text": "Candidate with experience in Python, python , SQL, NodeJS.", "years_exp": 0}
+{"candidate_id": "C023", "city": "Lahore", "raw_skills": ["python ", "Docker", "Machine Learning", "AWS", "JavaScript"], "resume_text": "Candidate with experience in python , Docker, Machine Learning, AWS, JavaScript.", "years_exp": 3}
+{"candidate_id": "C024", "city": "Lahore", "raw_skills": ["JavaScript", "NodeJS", "Excel", "React", "Node.js"], "resume_text": "Candidate with experience in JavaScript, NodeJS, Excel, React, Node.js.", "years_exp": 3}
+{"candidate_id": "C025", "city": "Peshawar", "raw_skills": ["AWS", "Docker", "SQL", "Machine Learning"], "resume_text": "Candidate with experience in AWS, Docker, SQL, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C026", "city": "Karachi", "raw_skills": ["python ", "SQL"], "resume_text": "Candidate with experience in python , SQL.", "years_exp": 2}
+{"candidate_id": "C027", "city": "Karachi", "raw_skills": ["Java", "Node.js"], "resume_text": "Candidate with experience in Java, Node.js.", "years_exp": 0}
+{"candidate_id": "C028", "city": "Lahore", "raw_skills": ["Python", "Node.js", "python ", "Docker", "SQL", "Excel"], "resume_text": "Candidate with experience in Python, Node.js, python , Docker, SQL, Excel.", "years_exp": 1}
+{"candidate_id": "C029", "city": "Lahore", "raw_skills": ["Node.js", "Excel", "JavaScript", "Machine Learning"], "resume_text": "Candidate with experience in Node.js, Excel, JavaScript, Machine Learning.", "years_exp": 3}
+{"candidate_id": "C030", "city": "Islamabad", "raw_skills": ["Node.js", "python ", "AWS", "React"], "resume_text": "Candidate with experience in Node.js, python , AWS, React.", "years_exp": 1}
+{"candidate_id": "C031", "city": "Peshawar", "raw_skills": ["Docker", "Python", "python ", "AWS"], "resume_text": "Candidate with experience in Docker, Python, python , AWS.", "years_exp": 3}
+{"candidate_id": "C032", "city": "Lahore", "raw_skills": ["Node.js"], "resume_text": "Candidate with experience in Node.js.", "years_exp": 0}
+{"candidate_id": "C033", "city": "Peshawar", "raw_skills": ["JavaScript", "React", "Docker", "NodeJS"], "resume_text": "Candidate with experience in JavaScript, React, Docker, NodeJS.", "years_exp": 0}
+{"candidate_id": "C034", "city": "Karachi", "raw_skills": ["Machine Learning"], "resume_text": "Candidate with experience in Machine Learning.", "years_exp": 0}
+{"candidate_id": "C035", "city": "Peshawar", "raw_skills": ["Python", "python ", "Node.js", "JavaScript", "React"], "resume_text": "Candidate with experience in Python, python , Node.js, JavaScript, React.", "years_exp": 2}
+{"candidate_id": "C036", "city": "Peshawar", "raw_skills": ["Python", "JavaScript", "React", "Docker"], "resume_text": "Candidate with experience in Python, JavaScript, React, Docker.", "years_exp": 1}
+{"candidate_id": "C037", "city": "Lahore", "raw_skills": ["NodeJS", "React", "Excel", "Machine Learning"], "resume_text": "Candidate with experience in NodeJS, React, Excel, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C038", "city": "Karachi", "raw_skills": ["Python", "Java"], "resume_text": "Candidate with experience in Python, Java.", "years_exp": 3}
+{"candidate_id": "C039", "city": "Peshawar", "raw_skills": ["Python"], "resume_text": "Candidate with experience in Python.", "years_exp": 2}
+{"candidate_id": "C040", "city": "Karachi", "raw_skills": ["JavaScript", "Python", "Excel", "python ", "Docker"], "resume_text": "Candidate with experience in JavaScript, Python, Excel, python , Docker.", "years_exp": 2}
+{"candidate_id": "C041", "city": "Karachi", "raw_skills": ["Node.js", "React", "python ", "Docker", "Python", "NodeJS"], "resume_text": "Candidate with experience in Node.js, React, python , Docker, Python, NodeJS.", "years_exp": 1}
+{"candidate_id": "C042", "city": "Islamabad", "raw_skills": ["Java", "Excel", "SQL", "NodeJS", "Node.js"], "resume_text": "Candidate with experience in Java, Excel, SQL, NodeJS, Node.js.", "years_exp": 0}
+{"candidate_id": "C043", "city": "Islamabad", "raw_skills": ["JavaScript", "AWS", "NodeJS", "Machine Learning"], "resume_text": "Candidate with experience in JavaScript, AWS, NodeJS, Machine Learning.", "years_exp": 8}
+{"candidate_id": "C044", "city": "Peshawar", "raw_skills": ["Python"], "resume_text": "Candidate with experience in Python.", "years_exp": 2}
+{"candidate_id": "C045", "city": "Lahore", "raw_skills": ["python ", "Docker", "Excel", "Node.js", "NodeJS"], "resume_text": "Candidate with experience in python , Docker, Excel, Node.js, NodeJS.", "years_exp": 8}
+{"candidate_id": "C046", "city": "Islamabad", "raw_skills": ["Node.js"], "resume_text": "Candidate with experience in Node.js.", "years_exp": 1}
+{"candidate_id": "C047", "city": "Karachi", "raw_skills": ["Excel", "NodeJS", "Java", "Docker"], "resume_text": "Candidate with experience in Excel, NodeJS, Java, Docker.", "years_exp": 3}
+{"candidate_id": "C048", "city": "Karachi", "raw_skills": ["NodeJS", "AWS", "python ", "JavaScript", "Docker"], "resume_text": "Candidate with experience in NodeJS, AWS, python , JavaScript, Docker.", "years_exp": 5}
+{"candidate_id": "C049", "city": "Islamabad", "raw_skills": ["Excel", "JavaScript", "NodeJS", "Java", "Node.js", "SQL"], "resume_text": "Candidate with experience in Excel, JavaScript, NodeJS, Java, Node.js, SQL.", "years_exp": 0}
+{"candidate_id": "C050", "city": "Peshawar", "raw_skills": ["NodeJS", "Excel", "Machine Learning", "Docker", "Python", "Java"], "resume_text": "Candidate with experience in NodeJS, Excel, Machine Learning, Docker, Python, Java.", "years_exp": 5}
+{"candidate_id": "C051", "city": "Islamabad", "raw_skills": ["Python"], "resume_text": "Candidate with experience in Python.", "years_exp": 3}
+{"candidate_id": "C052", "city": "Karachi", "raw_skills": ["NodeJS", "JavaScript", "Machine Learning", "Excel", "React", "Docker"], "resume_text": "Candidate with experience in NodeJS, JavaScript, Machine Learning, Excel, React, Docker.", "years_exp": 0}
+{"candidate_id": "C053", "city": "Lahore", "raw_skills": ["JavaScript", "Excel", "Python", "SQL", "Docker", "Node.js"], "resume_text": "Candidate with experience in JavaScript, Excel, Python, SQL, Docker, Node.js.", "years_exp": 0}
+{"candidate_id": "C054", "city": "Lahore", "raw_skills": ["Python", "SQL", "Node.js"], "resume_text": "Candidate with experience in Python, SQL, Node.js.", "years_exp": 3}
+{"candidate_id": "C055", "city": "Lahore", "raw_skills": ["Excel", "React", "Java"], "resume_text": "Candidate with experience in Excel, React, Java.", "years_exp": 8}
+{"candidate_id": "C056", "city": "Peshawar", "raw_skills": ["JavaScript", "Docker"], "resume_text": "Candidate with experience in JavaScript, Docker.", "years_exp": 0}
+{"candidate_id": "C057", "city": "Karachi", "raw_skills": ["SQL", "React", "Node.js", "NodeJS", "JavaScript", "AWS"], "resume_text": "Candidate with experience in SQL, React, Node.js, NodeJS, JavaScript, AWS.", "years_exp": 1}
+{"candidate_id": "C058", "city": "Lahore", "raw_skills": ["Machine Learning"], "resume_text": "Candidate with experience in Machine Learning.", "years_exp": 0}
+{"candidate_id": "C059", "city": "Karachi", "raw_skills": ["SQL", "NodeJS", "Node.js", "Java"], "resume_text": "Candidate with experience in SQL, NodeJS, Node.js, Java.", "years_exp": 3}
+{"candidate_id": "C060", "city": "Islamabad", "raw_skills": ["SQL", "NodeJS", "python ", "AWS"], "resume_text": "Candidate with experience in SQL, NodeJS, python , AWS.", "years_exp": 2}
+{"candidate_id": "C061", "city": "Karachi", "raw_skills": ["AWS", "Excel", "SQL", "Python"], "resume_text": "Candidate with experience in AWS, Excel, SQL, Python.", "years_exp": 5}
+{"candidate_id": "C062", "city": "Karachi", "raw_skills": ["JavaScript", "Java", "NodeJS"], "resume_text": "Candidate with experience in JavaScript, Java, NodeJS.", "years_exp": 0}
+{"candidate_id": "C063", "city": "Karachi", "raw_skills": ["SQL", "Docker", "React", "Excel"], "resume_text": "Candidate with experience in SQL, Docker, React, Excel.", "years_exp": 1}
+{"candidate_id": "C064", "city": "Lahore", "raw_skills": ["Node.js", "NodeJS", "Python", "React", "Java"], "resume_text": "Candidate with experience in Node.js, NodeJS, Python, React, Java.", "years_exp": 1}
+{"candidate_id": "C065", "city": "Islamabad", "raw_skills": ["AWS"], "resume_text": "Candidate with experience in AWS.", "years_exp": 2}
+{"candidate_id": "C066", "city": "Peshawar", "raw_skills": ["python ", "NodeJS", "Excel", "AWS", "React", "JavaScript"], "resume_text": "Candidate with experience in python , NodeJS, Excel, AWS, React, JavaScript.", "years_exp": 3}
+{"candidate_id": "C067", "city": "Islamabad", "raw_skills": ["JavaScript", "Node.js", "React", "Java", "Docker"], "resume_text": "Candidate with experience in JavaScript, Node.js, React, Java, Docker.", "years_exp": 1}
+{"candidate_id": "C068", "city": "Islamabad", "raw_skills": ["NodeJS"], "resume_text": "Candidate with experience in NodeJS.", "years_exp": 0}
+{"candidate_id": "C069", "city": "Peshawar", "raw_skills": ["Java", "AWS", "SQL", "Machine Learning", "Excel"], "resume_text": "Candidate with experience in Java, AWS, SQL, Machine Learning, Excel.", "years_exp": 3}
+{"candidate_id": "C070", "city": "Karachi", "raw_skills": ["Machine Learning", "JavaScript", "python ", "NodeJS", "SQL"], "resume_text": "Candidate with experience in Machine Learning, JavaScript, python , NodeJS, SQL.", "years_exp": 5}
+{"candidate_id": "C071", "city": "Lahore", "raw_skills": ["AWS", "NodeJS"], "resume_text": "Candidate with experience in AWS, NodeJS.", "years_exp": 5}
+{"candidate_id": "C072", "city": "Lahore", "raw_skills": ["Python", "Docker"], "resume_text": "Candidate with experience in Python, Docker.", "years_exp": 8}
+{"candidate_id": "C073", "city": "Peshawar", "raw_skills": ["python ", "Machine Learning", "React", "Node.js", "Java"], "resume_text": "Candidate with experience in python , Machine Learning, React, Node.js, Java.", "years_exp": 1}
+{"candidate_id": "C074", "city": "Karachi", "raw_skills": ["AWS", "Python"], "resume_text": "Candidate with experience in AWS, Python.", "years_exp": 3}
+{"candidate_id": "C075", "city": "Peshawar", "raw_skills": ["JavaScript", "Excel"], "resume_text": "Candidate with experience in JavaScript, Excel.", "years_exp": 0}
+{"candidate_id": "C076", "city": "Lahore", "raw_skills": ["python ", "Machine Learning"], "resume_text": "Candidate with experience in python , Machine Learning.", "years_exp": 5}
+{"candidate_id": "C077", "city": "Peshawar", "raw_skills": ["Excel", "Docker", "Java", "SQL", "Machine Learning", "NodeJS"], "resume_text": "Candidate with experience in Excel, Docker, Java, SQL, Machine Learning, NodeJS.", "years_exp": 5}
+{"candidate_id": "C078", "city": "Lahore", "raw_skills": ["Machine Learning", "JavaScript", "Docker", "Java", "NodeJS"], "resume_text": "Candidate with experience in Machine Learning, JavaScript, Docker, Java, NodeJS.", "years_exp": 5}
+{"candidate_id": "C079", "city": "Islamabad", "raw_skills": ["Excel", "Machine Learning", "Node.js"], "resume_text": "Candidate with experience in Excel, Machine Learning, Node.js.", "years_exp": 1}
+{"candidate_id": "C080", "city": "Karachi", "raw_skills": ["NodeJS", "Node.js", "Docker", "SQL", "Excel", "Java"], "resume_text": "Candidate with experience in NodeJS, Node.js, Docker, SQL, Excel, Java.", "years_exp": 0}
+{"candidate_id": "C081", "city": "Lahore", "raw_skills": ["React", "JavaScript"], "resume_text": "Candidate with experience in React, JavaScript.", "years_exp": 0}
+{"candidate_id": "C082", "city": "Karachi", "raw_skills": ["SQL", "Excel", "Machine Learning", "React"], "resume_text": "Candidate with experience in SQL, Excel, Machine Learning, React.", "years_exp": 0}
+{"candidate_id": "C083", "city": "Peshawar", "raw_skills": ["React", "Java", "Python", "Docker"], "resume_text": "Candidate with experience in React, Java, Python, Docker.", "years_exp": 0}
+{"candidate_id": "C084", "city": "Lahore", "raw_skills": ["NodeJS", "React", "AWS"], "resume_text": "Candidate with experience in NodeJS, React, AWS.", "years_exp": 2}
+{"candidate_id": "C085", "city": "Peshawar", "raw_skills": ["React", "Machine Learning", "Python"], "resume_text": "Candidate with experience in React, Machine Learning, Python.", "years_exp": 1}
+{"candidate_id": "C086", "city": "Karachi", "raw_skills": ["React", "JavaScript", "Machine Learning", "AWS", "Python", "Node.js"], "resume_text": "Candidate with experience in React, JavaScript, Machine Learning, AWS, Python, Node.js.", "years_exp": 0}
+{"candidate_id": "C087", "city": "Islamabad", "raw_skills": ["JavaScript", "Machine Learning", "Docker", "Python"], "resume_text": "Candidate with experience in JavaScript, Machine Learning, Docker, Python.", "years_exp": 1}
+{"candidate_id": "C088", "city": "Islamabad", "raw_skills": ["Machine Learning", "SQL"], "resume_text": "Candidate with experience in Machine Learning, SQL.", "years_exp": 3}
+{"candidate_id": "C089", "city": "Peshawar", "raw_skills": ["NodeJS", "React", "Docker", "python "], "resume_text": "Candidate with experience in NodeJS, React, Docker, python .", "years_exp": 0}
+{"candidate_id": "C090", "city": "Karachi", "raw_skills": ["Python", "SQL", "Node.js", "python ", "Docker"], "resume_text": "Candidate with experience in Python, SQL, Node.js, python , Docker.", "years_exp": 8}
+{"candidate_id": "C091", "city": "Lahore", "raw_skills": ["Python", "Java"], "resume_text": "Candidate with experience in Python, Java.", "years_exp": 0}
+{"candidate_id": "C092", "city": "Peshawar", "raw_skills": ["AWS", "python ", "Java", "Node.js"], "resume_text": "Candidate with experience in AWS, python , Java, Node.js.", "years_exp": 3}
+{"candidate_id": "C093", "city": "Karachi", "raw_skills": ["JavaScript", "Java", "AWS"], "resume_text": "Candidate with experience in JavaScript, Java, AWS.", "years_exp": 3}
+{"candidate_id": "C094", "city": "Karachi", "raw_skills": ["NodeJS", "python "], "resume_text": "Candidate with experience in NodeJS, python .", "years_exp": 8}
+{"candidate_id": "C095", "city": "Lahore", "raw_skills": ["AWS", "React", "Docker", "Node.js", "python "], "resume_text": "Candidate with experience in AWS, React, Docker, Node.js, python .", "years_exp": 0}
+{"candidate_id": "C096", "city": "Karachi", "raw_skills": ["AWS", "Java", "python "], "resume_text": "Candidate with experience in AWS, Java, python .", "years_exp": 1}
+{"candidate_id": "C097", "city": "Islamabad", "raw_skills": ["AWS", "SQL", "python ", "Excel"], "resume_text": "Candidate with experience in AWS, SQL, python , Excel.", "years_exp": 0}
+{"candidate_id": "C098", "city": "Peshawar", "raw_skills": ["Machine Learning", "python ", "React", "SQL"], "resume_text": "Candidate with experience in Machine Learning, python , React, SQL.", "years_exp": 3}
+{"candidate_id": "C099", "city": "Peshawar", "raw_skills": ["JavaScript", "Excel", "NodeJS", "AWS"], "resume_text": "Candidate with experience in JavaScript, Excel, NodeJS, AWS.", "years_exp": 2}
+{"candidate_id": "C100", "city": "Peshawar", "raw_skills": ["Java", "NodeJS", "SQL", "Node.js", "python ", "JavaScript"], "resume_text": "Candidate with experience in Java, NodeJS, SQL, Node.js, python , JavaScript.", "years_exp": 0}
+{"candidate_id": "C101", "city": "Karachi", "raw_skills": ["Java", "Docker", "React", "SQL"], "resume_text": "Candidate with experience in Java, Docker, React, SQL.", "years_exp": 2}
+{"candidate_id": "C102", "city": "Islamabad", "raw_skills": ["JavaScript", "Machine Learning", "Node.js"], "resume_text": "Candidate with experience in JavaScript, Machine Learning, Node.js.", "years_exp": 3}
+{"candidate_id": "C103", "city": "Karachi", "raw_skills": ["NodeJS", "Java", "Docker"], "resume_text": "Candidate with experience in NodeJS, Java, Docker.", "years_exp": 2}
+{"candidate_id": "C104", "city": "Peshawar", "raw_skills": ["python ", "Node.js"], "resume_text": "Candidate with experience in python , Node.js.", "years_exp": 2}
+{"candidate_id": "C105", "city": "Peshawar", "raw_skills": ["Docker", "Machine Learning"], "resume_text": "Candidate with experience in Docker, Machine Learning.", "years_exp": 1}
+{"candidate_id": "C106", "city": "Islamabad", "raw_skills": ["python "], "resume_text": "Candidate with experience in python .", "years_exp": 0}
+{"candidate_id": "C107", "city": "Islamabad", "raw_skills": ["Node.js", "NodeJS", "Java", "SQL", "Machine Learning", "AWS"], "resume_text": "Candidate with experience in Node.js, NodeJS, Java, SQL, Machine Learning, AWS.", "years_exp": 1}
+{"candidate_id": "C108", "city": "Islamabad", "raw_skills": ["Excel", "SQL", "AWS", "Machine Learning", "NodeJS", "JavaScript"], "resume_text": "Candidate with experience in Excel, SQL, AWS, Machine Learning, NodeJS, JavaScript.", "years_exp": 0}
+{"candidate_id": "C109", "city": "Lahore", "raw_skills": ["Node.js", "SQL", "python ", "Excel", "JavaScript", "Java"], "resume_text": "Candidate with experience in Node.js, SQL, python , Excel, JavaScript, Java.", "years_exp": 3}
+{"candidate_id": "C110", "city": "Islamabad", "raw_skills": ["Docker", "Java", "Excel"], "resume_text": "Candidate with experience in Docker, Java, Excel.", "years_exp": 8}
+{"candidate_id": "C111", "city": "Islamabad", "raw_skills": ["NodeJS", "Node.js"], "resume_text": "Candidate with experience in NodeJS, Node.js.", "years_exp": 0}
+{"candidate_id": "C112", "city": "Lahore", "raw_skills": ["Docker"], "resume_text": "Candidate with experience in Docker.", "years_exp": 1}
+{"candidate_id": "C113", "city": "Islamabad", "raw_skills": ["Excel"], "resume_text": "Candidate with experience in Excel.", "years_exp": 3}
+{"candidate_id": "C114", "city": "Karachi", "raw_skills": ["AWS", "Machine Learning"], "resume_text": "Candidate with experience in AWS, Machine Learning.", "years_exp": 5}
+{"candidate_id": "C115", "city": "Lahore", "raw_skills": ["NodeJS", "Machine Learning", "AWS", "Java", "SQL"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, AWS, Java, SQL.", "years_exp": 8}
+{"candidate_id": "C116", "city": "Peshawar", "raw_skills": ["Machine Learning", "python ", "AWS"], "resume_text": "Candidate with experience in Machine Learning, python , AWS.", "years_exp": 2}
+{"candidate_id": "C117", "city": "Islamabad", "raw_skills": ["AWS", "Docker", "Python", "JavaScript", "Excel"], "resume_text": "Candidate with experience in AWS, Docker, Python, JavaScript, Excel.", "years_exp": 0}
+{"candidate_id": "C118", "city": "Peshawar", "raw_skills": ["python ", "Excel"], "resume_text": "Candidate with experience in python , Excel.", "years_exp": 2}
+{"candidate_id": "C119", "city": "Islamabad", "raw_skills": ["Node.js", "Excel", "React", "Machine Learning", "AWS"], "resume_text": "Candidate with experience in Node.js, Excel, React, Machine Learning, AWS.", "years_exp": 5}
+{"candidate_id": "C120", "city": "Karachi", "raw_skills": ["NodeJS", "Java", "AWS", "Python"], "resume_text": "Candidate with experience in NodeJS, Java, AWS, Python.", "years_exp": 8}
+{"candidate_id": "C121", "city": "Islamabad", "raw_skills": ["AWS", "Node.js"], "resume_text": "Candidate with experience in AWS, Node.js.", "years_exp": 3}
+{"candidate_id": "C122", "city": "Karachi", "raw_skills": ["Node.js", "JavaScript"], "resume_text": "Candidate with experience in Node.js, JavaScript.", "years_exp": 0}
+{"candidate_id": "C123", "city": "Karachi", "raw_skills": ["Machine Learning", "Java", "Docker", "NodeJS"], "resume_text": "Candidate with experience in Machine Learning, Java, Docker, NodeJS.", "years_exp": 0}
+{"candidate_id": "C124", "city": "Lahore", "raw_skills": ["NodeJS", "Machine Learning", "python ", "Node.js", "Docker", "React"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, python , Node.js, Docker, React.", "years_exp": 1}
+{"candidate_id": "C125", "city": "Karachi", "raw_skills": ["Node.js", "AWS", "JavaScript", "NodeJS", "Java"], "resume_text": "Candidate with experience in Node.js, AWS, JavaScript, NodeJS, Java.", "years_exp": 0}
+{"candidate_id": "C126", "city": "Peshawar", "raw_skills": ["Java", "Docker", "NodeJS"], "resume_text": "Candidate with experience in Java, Docker, NodeJS.", "years_exp": 0}
+{"candidate_id": "C127", "city": "Karachi", "raw_skills": ["NodeJS", "React", "Docker", "Excel", "Machine Learning", "Node.js"], "resume_text": "Candidate with experience in NodeJS, React, Docker, Excel, Machine Learning, Node.js.", "years_exp": 2}
+{"candidate_id": "C128", "city": "Karachi", "raw_skills": ["Docker", "SQL", "Java", "NodeJS"], "resume_text": "Candidate with experience in Docker, SQL, Java, NodeJS.", "years_exp": 0}
+{"candidate_id": "C129", "city": "Lahore", "raw_skills": ["Java", "Docker", "Python", "NodeJS", "AWS", "React"], "resume_text": "Candidate with experience in Java, Docker, Python, NodeJS, AWS, React.", "years_exp": 2}
+{"candidate_id": "C130", "city": "Peshawar", "raw_skills": ["Machine Learning", "NodeJS", "JavaScript", "React", "Docker", "Python"], "resume_text": "Candidate with experience in Machine Learning, NodeJS, JavaScript, React, Docker, Python.", "years_exp": 1}
+{"candidate_id": "C131", "city": "Lahore", "raw_skills": ["SQL", "AWS", "python "], "resume_text": "Candidate with experience in SQL, AWS, python .", "years_exp": 1}
+{"candidate_id": "C132", "city": "Karachi", "raw_skills": ["Machine Learning", "NodeJS", "React", "Excel", "Python", "Node.js"], "resume_text": "Candidate with experience in Machine Learning, NodeJS, React, Excel, Python, Node.js.", "years_exp": 1}
+{"candidate_id": "C133", "city": "Karachi", "raw_skills": ["python ", "React", "Excel"], "resume_text": "Candidate with experience in python , React, Excel.", "years_exp": 3}
+{"candidate_id": "C134", "city": "Peshawar", "raw_skills": ["Machine Learning", "React", "Python", "Node.js", "SQL"], "resume_text": "Candidate with experience in Machine Learning, React, Python, Node.js, SQL.", "years_exp": 2}
+{"candidate_id": "C135", "city": "Islamabad", "raw_skills": ["Node.js"], "resume_text": "Candidate with experience in Node.js.", "years_exp": 2}
+{"candidate_id": "C136", "city": "Karachi", "raw_skills": ["Machine Learning", "Docker", "python "], "resume_text": "Candidate with experience in Machine Learning, Docker, python .", "years_exp": 8}
+{"candidate_id": "C137", "city": "Peshawar", "raw_skills": ["Node.js", "JavaScript", "NodeJS", "Excel", "Python"], "resume_text": "Candidate with experience in Node.js, JavaScript, NodeJS, Excel, Python.", "years_exp": 0}
+{"candidate_id": "C138", "city": "Karachi", "raw_skills": ["Machine Learning"], "resume_text": "Candidate with experience in Machine Learning.", "years_exp": 2}
+{"candidate_id": "C139", "city": "Islamabad", "raw_skills": ["Machine Learning", "NodeJS"], "resume_text": "Candidate with experience in Machine Learning, NodeJS.", "years_exp": 1}
+{"candidate_id": "C140", "city": "Lahore", "raw_skills": ["Machine Learning", "Node.js", "Docker", "Excel"], "resume_text": "Candidate with experience in Machine Learning, Node.js, Docker, Excel.", "years_exp": 1}
+{"candidate_id": "C141", "city": "Islamabad", "raw_skills": ["Excel", "JavaScript", "python ", "NodeJS", "React"], "resume_text": "Candidate with experience in Excel, JavaScript, python , NodeJS, React.", "years_exp": 8}
+{"candidate_id": "C142", "city": "Lahore", "raw_skills": ["NodeJS", "Python", "Docker", "Java", "Machine Learning"], "resume_text": "Candidate with experience in NodeJS, Python, Docker, Java, Machine Learning.", "years_exp": 1}
+{"candidate_id": "C143", "city": "Peshawar", "raw_skills": ["SQL", "Docker", "Excel", "Java"], "resume_text": "Candidate with experience in SQL, Docker, Excel, Java.", "years_exp": 2}
+{"candidate_id": "C144", "city": "Peshawar", "raw_skills": ["Node.js", "Docker", "Java"], "resume_text": "Candidate with experience in Node.js, Docker, Java.", "years_exp": 0}
+{"candidate_id": "C145", "city": "Peshawar", "raw_skills": ["Python", "SQL", "Machine Learning", "React"], "resume_text": "Candidate with experience in Python, SQL, Machine Learning, React.", "years_exp": 8}
+{"candidate_id": "C146", "city": "Karachi", "raw_skills": ["JavaScript", "Machine Learning", "Python", "Docker", "SQL", "React"], "resume_text": "Candidate with experience in JavaScript, Machine Learning, Python, Docker, SQL, React.", "years_exp": 5}
+{"candidate_id": "C147", "city": "Lahore", "raw_skills": ["python ", "Excel", "Machine Learning", "Python"], "resume_text": "Candidate with experience in python , Excel, Machine Learning, Python.", "years_exp": 1}
+{"candidate_id": "C148", "city": "Peshawar", "raw_skills": ["JavaScript", "python ", "Machine Learning", "NodeJS", "SQL", "Excel"], "resume_text": "Candidate with experience in JavaScript, python , Machine Learning, NodeJS, SQL, Excel.", "years_exp": 2}
+{"candidate_id": "C149", "city": "Islamabad", "raw_skills": ["AWS", "Excel", "React"], "resume_text": "Candidate with experience in AWS, Excel, React.", "years_exp": 2}
+{"candidate_id": "C150", "city": "Lahore", "raw_skills": ["Excel", "Python", "Java", "python "], "resume_text": "Candidate with experience in Excel, Python, Java, python .", "years_exp": 2}
+{"candidate_id": "C151", "city": "Karachi", "raw_skills": ["Node.js", "python ", "React"], "resume_text": "Candidate with experience in Node.js, python , React.", "years_exp": 3}
+{"candidate_id": "C152", "city": "Islamabad", "raw_skills": ["python ", "Machine Learning", "JavaScript", "NodeJS", "Python", "AWS"], "resume_text": "Candidate with experience in python , Machine Learning, JavaScript, NodeJS, Python, AWS.", "years_exp": 3}
+{"candidate_id": "C153", "city": "Lahore", "raw_skills": ["SQL", "Docker", "React"], "resume_text": "Candidate with experience in SQL, Docker, React.", "years_exp": 0}
+{"candidate_id": "C154", "city": "Lahore", "raw_skills": ["Java", "AWS", "JavaScript", "Docker"], "resume_text": "Candidate with experience in Java, AWS, JavaScript, Docker.", "years_exp": 0}
+{"candidate_id": "C155", "city": "Lahore", "raw_skills": ["Java", "AWS", "Node.js", "Machine Learning"], "resume_text": "Candidate with experience in Java, AWS, Node.js, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C156", "city": "Lahore", "raw_skills": ["NodeJS", "Machine Learning", "Docker", "Python", "AWS", "JavaScript"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, Docker, Python, AWS, JavaScript.", "years_exp": 0}
+{"candidate_id": "C157", "city": "Islamabad", "raw_skills": ["Java", "NodeJS", "React"], "resume_text": "Candidate with experience in Java, NodeJS, React.", "years_exp": 2}
+{"candidate_id": "C158", "city": "Karachi", "raw_skills": ["Node.js", "React", "Machine Learning"], "resume_text": "Candidate with experience in Node.js, React, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C159", "city": "Peshawar", "raw_skills": ["SQL", "Java", "NodeJS", "AWS", "Python"], "resume_text": "Candidate with experience in SQL, Java, NodeJS, AWS, Python.", "years_exp": 1}
+{"candidate_id": "C160", "city": "Lahore", "raw_skills": ["AWS", "Python", "Java", "Machine Learning", "NodeJS"], "resume_text": "Candidate with experience in AWS, Python, Java, Machine Learning, NodeJS.", "years_exp": 2}
+{"candidate_id": "C161", "city": "Islamabad", "raw_skills": ["Node.js", "AWS", "Docker"], "resume_text": "Candidate with experience in Node.js, AWS, Docker.", "years_exp": 3}
+{"candidate_id": "C162", "city": "Peshawar", "raw_skills": ["AWS", "Docker", "JavaScript", "python ", "Python", "Java"], "resume_text": "Candidate with experience in AWS, Docker, JavaScript, python , Python, Java.", "years_exp": 0}
+{"candidate_id": "C163", "city": "Islamabad", "raw_skills": ["Docker", "JavaScript", "python "], "resume_text": "Candidate with experience in Docker, JavaScript, python .", "years_exp": 1}
+{"candidate_id": "C164", "city": "Islamabad", "raw_skills": ["JavaScript", "Node.js", "Docker", "Excel"], "resume_text": "Candidate with experience in JavaScript, Node.js, Docker, Excel.", "years_exp": 2}
+{"candidate_id": "C165", "city": "Islamabad", "raw_skills": ["JavaScript", "NodeJS", "Machine Learning"], "resume_text": "Candidate with experience in JavaScript, NodeJS, Machine Learning.", "years_exp": 3}
+{"candidate_id": "C166", "city": "Lahore", "raw_skills": ["python ", "Machine Learning", "Docker"], "resume_text": "Candidate with experience in python , Machine Learning, Docker.", "years_exp": 3}
+{"candidate_id": "C167", "city": "Peshawar", "raw_skills": ["AWS", "Docker"], "resume_text": "Candidate with experience in AWS, Docker.", "years_exp": 8}
+{"candidate_id": "C168", "city": "Karachi", "raw_skills": ["SQL", "python ", "React", "Python", "NodeJS"], "resume_text": "Candidate with experience in SQL, python , React, Python, NodeJS.", "years_exp": 2}
+{"candidate_id": "C169", "city": "Lahore", "raw_skills": ["Docker", "AWS", "NodeJS", "React", "SQL", "Python"], "resume_text": "Candidate with experience in Docker, AWS, NodeJS, React, SQL, Python.", "years_exp": 2}
+{"candidate_id": "C170", "city": "Peshawar", "raw_skills": ["Excel", "SQL", "Java", "Node.js", "python "], "resume_text": "Candidate with experience in Excel, SQL, Java, Node.js, python .", "years_exp": 5}
+{"candidate_id": "C171", "city": "Lahore", "raw_skills": ["AWS", "React", "python "], "resume_text": "Candidate with experience in AWS, React, python .", "years_exp": 0}
+{"candidate_id": "C172", "city": "Peshawar", "raw_skills": ["NodeJS"], "resume_text": "Candidate with experience in NodeJS.", "years_exp": 0}
+{"candidate_id": "C173", "city": "Peshawar", "raw_skills": ["Excel", "JavaScript"], "resume_text": "Candidate with experience in Excel, JavaScript.", "years_exp": 2}
+{"candidate_id": "C174", "city": "Karachi", "raw_skills": ["Docker", "Excel", "React", "JavaScript", "Java", "SQL"], "resume_text": "Candidate with experience in Docker, Excel, React, JavaScript, Java, SQL.", "years_exp": 5}
+{"candidate_id": "C175", "city": "Peshawar", "raw_skills": ["React", "NodeJS", "Python", "SQL", "Node.js"], "resume_text": "Candidate with experience in React, NodeJS, Python, SQL, Node.js.", "years_exp": 1}
+{"candidate_id": "C176", "city": "Islamabad", "raw_skills": ["SQL", "python "], "resume_text": "Candidate with experience in SQL, python .", "years_exp": 2}
+{"candidate_id": "C177", "city": "Peshawar", "raw_skills": ["SQL", "Python", "React", "NodeJS", "Node.js", "AWS"], "resume_text": "Candidate with experience in SQL, Python, React, NodeJS, Node.js, AWS.", "years_exp": 0}
+{"candidate_id": "C178", "city": "Karachi", "raw_skills": ["AWS", "Docker"], "resume_text": "Candidate with experience in AWS, Docker.", "years_exp": 0}
+{"candidate_id": "C179", "city": "Lahore", "raw_skills": ["Node.js", "JavaScript", "Java"], "resume_text": "Candidate with experience in Node.js, JavaScript, Java.", "years_exp": 0}
+{"candidate_id": "C180", "city": "Lahore", "raw_skills": ["Node.js", "Java", "Docker", "AWS", "SQL"], "resume_text": "Candidate with experience in Node.js, Java, Docker, AWS, SQL.", "years_exp": 3}
+{"candidate_id": "C181", "city": "Lahore", "raw_skills": ["Python", "NodeJS", "JavaScript", "Java", "AWS"], "resume_text": "Candidate with experience in Python, NodeJS, JavaScript, Java, AWS.", "years_exp": 0}
+{"candidate_id": "C182", "city": "Karachi", "raw_skills": ["JavaScript"], "resume_text": "Candidate with experience in JavaScript.", "years_exp": 1}
+{"candidate_id": "C183", "city": "Karachi", "raw_skills": ["Java", "SQL"], "resume_text": "Candidate with experience in Java, SQL.", "years_exp": 0}
+{"candidate_id": "C184", "city": "Peshawar", "raw_skills": ["JavaScript"], "resume_text": "Candidate with experience in JavaScript.", "years_exp": 2}
+{"candidate_id": "C185", "city": "Lahore", "raw_skills": ["python ", "Machine Learning", "AWS", "SQL", "Docker", "Node.js"], "resume_text": "Candidate with experience in python , Machine Learning, AWS, SQL, Docker, Node.js.", "years_exp": 8}
+{"candidate_id": "C186", "city": "Islamabad", "raw_skills": ["Docker"], "resume_text": "Candidate with experience in Docker.", "years_exp": 2}
+{"candidate_id": "C187", "city": "Peshawar", "raw_skills": ["Python"], "resume_text": "Candidate with experience in Python.", "years_exp": 5}
+{"candidate_id": "C188", "city": "Karachi", "raw_skills": ["AWS", "python ", "Machine Learning", "Java"], "resume_text": "Candidate with experience in AWS, python , Machine Learning, Java.", "years_exp": 5}
+{"candidate_id": "C189", "city": "Lahore", "raw_skills": ["Java", "JavaScript", "python "], "resume_text": "Candidate with experience in Java, JavaScript, python .", "years_exp": 1}
+{"candidate_id": "C190", "city": "Peshawar", "raw_skills": ["Java", "Excel", "SQL", "React", "NodeJS", "Node.js"], "resume_text": "Candidate with experience in Java, Excel, SQL, React, NodeJS, Node.js.", "years_exp": 0}
+{"candidate_id": "C191", "city": "Lahore", "raw_skills": ["python ", "AWS", "Excel", "Node.js", "React", "Java"], "resume_text": "Candidate with experience in python , AWS, Excel, Node.js, React, Java.", "years_exp": 1}
+{"candidate_id": "C192", "city": "Peshawar", "raw_skills": ["React", "Docker", "python ", "SQL"], "resume_text": "Candidate with experience in React, Docker, python , SQL.", "years_exp": 1}
+{"candidate_id": "C193", "city": "Karachi", "raw_skills": ["SQL", "JavaScript", "Machine Learning"], "resume_text": "Candidate with experience in SQL, JavaScript, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C194", "city": "Peshawar", "raw_skills": ["python "], "resume_text": "Candidate with experience in python .", "years_exp": 0}
+{"candidate_id": "C195", "city": "Karachi", "raw_skills": ["SQL", "JavaScript", "Excel", "Python", "Docker", "Machine Learning"], "resume_text": "Candidate with experience in SQL, JavaScript, Excel, Python, Docker, Machine Learning.", "years_exp": 1}
+{"candidate_id": "C196", "city": "Lahore", "raw_skills": ["React", "Python", "NodeJS", "Java", "SQL", "AWS"], "resume_text": "Candidate with experience in React, Python, NodeJS, Java, SQL, AWS.", "years_exp": 0}
+{"candidate_id": "C197", "city": "Islamabad", "raw_skills": ["Node.js", "python ", "SQL", "Excel"], "resume_text": "Candidate with experience in Node.js, python , SQL, Excel.", "years_exp": 0}
+{"candidate_id": "C198", "city": "Karachi", "raw_skills": ["Java", "Node.js", "React"], "resume_text": "Candidate with experience in Java, Node.js, React.", "years_exp": 2}
+{"candidate_id": "C199", "city": "Islamabad", "raw_skills": ["Docker", "NodeJS", "Python", "JavaScript", "AWS", "SQL"], "resume_text": "Candidate with experience in Docker, NodeJS, Python, JavaScript, AWS, SQL.", "years_exp": 8}
+{"candidate_id": "C200", "city": "Peshawar", "raw_skills": ["Python", "JavaScript", "AWS"], "resume_text": "Candidate with experience in Python, JavaScript, AWS.", "years_exp": 0}
+{"candidate_id": "C201", "city": "Peshawar", "raw_skills": ["AWS", "Python", "python ", "Excel", "Node.js", "Machine Learning"], "resume_text": "Candidate with experience in AWS, Python, python , Excel, Node.js, Machine Learning.", "years_exp": 2}
+{"candidate_id": "C202", "city": "Islamabad", "raw_skills": ["SQL", "NodeJS"], "resume_text": "Candidate with experience in SQL, NodeJS.", "years_exp": 3}
+{"candidate_id": "C203", "city": "Karachi", "raw_skills": ["Java", "python ", "Python", "JavaScript", "Excel"], "resume_text": "Candidate with experience in Java, python , Python, JavaScript, Excel.", "years_exp": 3}
+{"candidate_id": "C204", "city": "Peshawar", "raw_skills": ["Machine Learning", "AWS", "React"], "resume_text": "Candidate with experience in Machine Learning, AWS, React.", "years_exp": 2}
+{"candidate_id": "C205", "city": "Islamabad", "raw_skills": ["NodeJS", "Node.js", "Excel", "python "], "resume_text": "Candidate with experience in NodeJS, Node.js, Excel, python .", "years_exp": 1}
+{"candidate_id": "C206", "city": "Peshawar", "raw_skills": ["AWS", "Docker", "Java"], "resume_text": "Candidate with experience in AWS, Docker, Java.", "years_exp": 2}
+{"candidate_id": "C207", "city": "Karachi", "raw_skills": ["Python", "Node.js", "React"], "resume_text": "Candidate with experience in Python, Node.js, React.", "years_exp": 0}
+{"candidate_id": "C208", "city": "Islamabad", "raw_skills": ["Node.js", "JavaScript", "NodeJS"], "resume_text": "Candidate with experience in Node.js, JavaScript, NodeJS.", "years_exp": 1}
+{"candidate_id": "C209", "city": "Peshawar", "raw_skills": ["Machine Learning"], "resume_text": "Candidate with experience in Machine Learning.", "years_exp": 0}
+{"candidate_id": "C210", "city": "Islamabad", "raw_skills": ["Excel", "Node.js", "Docker", "Java"], "resume_text": "Candidate with experience in Excel, Node.js, Docker, Java.", "years_exp": 0}
+{"candidate_id": "C211", "city": "Islamabad", "raw_skills": ["Python", "React", "Docker", "Machine Learning", "python ", "AWS"], "resume_text": "Candidate with experience in Python, React, Docker, Machine Learning, python , AWS.", "years_exp": 2}
+{"candidate_id": "C212", "city": "Peshawar", "raw_skills": ["React", "AWS", "Docker", "NodeJS", "python "], "resume_text": "Candidate with experience in React, AWS, Docker, NodeJS, python .", "years_exp": 0}
+{"candidate_id": "C213", "city": "Islamabad", "raw_skills": ["JavaScript", "Java", "Machine Learning"], "resume_text": "Candidate with experience in JavaScript, Java, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C214", "city": "Peshawar", "raw_skills": ["Node.js"], "resume_text": "Candidate with experience in Node.js.", "years_exp": 2}
+{"candidate_id": "C215", "city": "Islamabad", "raw_skills": ["python ", "React", "NodeJS", "SQL", "Node.js"], "resume_text": "Candidate with experience in python , React, NodeJS, SQL, Node.js.", "years_exp": 3}
+{"candidate_id": "C216", "city": "Karachi", "raw_skills": ["Excel"], "resume_text": "Candidate with experience in Excel.", "years_exp": 2}
+{"candidate_id": "C217", "city": "Lahore", "raw_skills": ["SQL", "Docker"], "resume_text": "Candidate with experience in SQL, Docker.", "years_exp": 0}
+{"candidate_id": "C218", "city": "Lahore", "raw_skills": ["NodeJS", "Node.js"], "resume_text": "Candidate with experience in NodeJS, Node.js.", "years_exp": 2}
+{"candidate_id": "C219", "city": "Islamabad", "raw_skills": ["python ", "JavaScript", "Machine Learning", "Java", "Excel", "SQL"], "resume_text": "Candidate with experience in python , JavaScript, Machine Learning, Java, Excel, SQL.", "years_exp": 5}
+{"candidate_id": "C220", "city": "Islamabad", "raw_skills": ["SQL", "JavaScript", "Machine Learning", "python ", "Java", "Node.js"], "resume_text": "Candidate with experience in SQL, JavaScript, Machine Learning, python , Java, Node.js.", "years_exp": 3}
+{"candidate_id": "C221", "city": "Peshawar", "raw_skills": ["Python", "SQL", "Excel", "python ", "NodeJS"], "resume_text": "Candidate with experience in Python, SQL, Excel, python , NodeJS.", "years_exp": 2}
+{"candidate_id": "C222", "city": "Islamabad", "raw_skills": ["SQL"], "resume_text": "Candidate with experience in SQL.", "years_exp": 0}
+{"candidate_id": "C223", "city": "Peshawar", "raw_skills": ["Java"], "resume_text": "Candidate with experience in Java.", "years_exp": 2}
+{"candidate_id": "C224", "city": "Peshawar", "raw_skills": ["Docker", "Python", "Machine Learning", "Node.js", "SQL"], "resume_text": "Candidate with experience in Docker, Python, Machine Learning, Node.js, SQL.", "years_exp": 2}
+{"candidate_id": "C225", "city": "Karachi", "raw_skills": ["Machine Learning"], "resume_text": "Candidate with experience in Machine Learning.", "years_exp": 5}
+{"candidate_id": "C226", "city": "Lahore", "raw_skills": ["Docker", "python ", "Excel"], "resume_text": "Candidate with experience in Docker, python , Excel.", "years_exp": 0}
+{"candidate_id": "C227", "city": "Islamabad", "raw_skills": ["Machine Learning", "Docker", "Excel", "Java", "JavaScript", "AWS"], "resume_text": "Candidate with experience in Machine Learning, Docker, Excel, Java, JavaScript, AWS.", "years_exp": 5}
+{"candidate_id": "C228", "city": "Islamabad", "raw_skills": ["React", "SQL", "Java", "Python"], "resume_text": "Candidate with experience in React, SQL, Java, Python.", "years_exp": 0}
+{"candidate_id": "C229", "city": "Peshawar", "raw_skills": ["Excel"], "resume_text": "Candidate with experience in Excel.", "years_exp": 1}
+{"candidate_id": "C230", "city": "Lahore", "raw_skills": ["AWS", "Java", "JavaScript", "SQL", "python ", "NodeJS"], "resume_text": "Candidate with experience in AWS, Java, JavaScript, SQL, python , NodeJS.", "years_exp": 5}
+{"candidate_id": "C231", "city": "Lahore", "raw_skills": ["AWS", "Docker", "React"], "resume_text": "Candidate with experience in AWS, Docker, React.", "years_exp": 2}
+{"candidate_id": "C232", "city": "Peshawar", "raw_skills": ["NodeJS"], "resume_text": "Candidate with experience in NodeJS.", "years_exp": 2}
+{"candidate_id": "C233", "city": "Karachi", "raw_skills": ["JavaScript", "AWS", "Excel"], "resume_text": "Candidate with experience in JavaScript, AWS, Excel.", "years_exp": 2}
+{"candidate_id": "C234", "city": "Islamabad", "raw_skills": ["Excel", "SQL", "Python", "AWS"], "resume_text": "Candidate with experience in Excel, SQL, Python, AWS.", "years_exp": 0}
+{"candidate_id": "C235", "city": "Lahore", "raw_skills": ["SQL", "Machine Learning"], "resume_text": "Candidate with experience in SQL, Machine Learning.", "years_exp": 0}
+{"candidate_id": "C236", "city": "Islamabad", "raw_skills": ["JavaScript", "python "], "resume_text": "Candidate with experience in JavaScript, python .", "years_exp": 5}
+{"candidate_id": "C237", "city": "Karachi", "raw_skills": ["Excel"], "resume_text": "Candidate with experience in Excel.", "years_exp": 3}
+{"candidate_id": "C238", "city": "Lahore", "raw_skills": ["JavaScript", "Java", "React", "Docker", "Excel"], "resume_text": "Candidate with experience in JavaScript, Java, React, Docker, Excel.", "years_exp": 5}
+{"candidate_id": "C239", "city": "Lahore", "raw_skills": ["JavaScript", "Machine Learning", "Python", "React", "SQL"], "resume_text": "Candidate with experience in JavaScript, Machine Learning, Python, React, SQL.", "years_exp": 8}
+{"candidate_id": "C240", "city": "Islamabad", "raw_skills": ["NodeJS", "Machine Learning", "Node.js", "Excel", "Java"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, Node.js, Excel, Java.", "years_exp": 8}
+{"candidate_id": "C241", "city": "Peshawar", "raw_skills": ["Node.js", "SQL", "Java", "Machine Learning"], "resume_text": "Candidate with experience in Node.js, SQL, Java, Machine Learning.", "years_exp": 3}
+{"candidate_id": "C242", "city": "Lahore", "raw_skills": ["Excel", "Docker", "React", "JavaScript"], "resume_text": "Candidate with experience in Excel, Docker, React, JavaScript.", "years_exp": 5}
+{"candidate_id": "C243", "city": "Peshawar", "raw_skills": ["NodeJS", "Python"], "resume_text": "Candidate with experience in NodeJS, Python.", "years_exp": 5}
+{"candidate_id": "C244", "city": "Lahore", "raw_skills": ["python ", "Excel", "Docker", "NodeJS", "Java"], "resume_text": "Candidate with experience in python , Excel, Docker, NodeJS, Java.", "years_exp": 1}
+{"candidate_id": "C245", "city": "Islamabad", "raw_skills": ["JavaScript", "React", "python ", "Node.js", "Machine Learning"], "resume_text": "Candidate with experience in JavaScript, React, python , Node.js, Machine Learning.", "years_exp": 8}
+{"candidate_id": "C246", "city": "Lahore", "raw_skills": ["Python", "React", "Excel", "SQL"], "resume_text": "Candidate with experience in Python, React, Excel, SQL.", "years_exp": 1}
+{"candidate_id": "C247", "city": "Lahore", "raw_skills": ["SQL"], "resume_text": "Candidate with experience in SQL.", "years_exp": 0}
+{"candidate_id": "C248", "city": "Islamabad", "raw_skills": ["Docker"], "resume_text": "Candidate with experience in Docker.", "years_exp": 3}
+{"candidate_id": "C249", "city": "Peshawar", "raw_skills": ["Python", "NodeJS"], "resume_text": "Candidate with experience in Python, NodeJS.", "years_exp": 3}
+{"candidate_id": "C250", "city": "Peshawar", "raw_skills": ["Docker", "Machine Learning"], "resume_text": "Candidate with experience in Docker, Machine Learning.", "years_exp": 2}
+{"candidate_id": "C251", "city": "Islamabad", "raw_skills": ["Python"], "resume_text": "Candidate with experience in Python.", "years_exp": 0}
+{"candidate_id": "C252", "city": "Peshawar", "raw_skills": ["Excel", "Java"], "resume_text": "Candidate with experience in Excel, Java.", "years_exp": 0}
+{"candidate_id": "C253", "city": "Karachi", "raw_skills": ["Node.js", "NodeJS", "python "], "resume_text": "Candidate with experience in Node.js, NodeJS, python .", "years_exp": 0}
+{"candidate_id": "C254", "city": "Karachi", "raw_skills": ["Java", "Machine Learning", "python ", "Docker", "AWS", "NodeJS"], "resume_text": "Candidate with experience in Java, Machine Learning, python , Docker, AWS, NodeJS.", "years_exp": 2}
+{"candidate_id": "C255", "city": "Islamabad", "raw_skills": ["Node.js", "JavaScript", "NodeJS", "React", "Python"], "resume_text": "Candidate with experience in Node.js, JavaScript, NodeJS, React, Python.", "years_exp": 0}
+{"candidate_id": "C256", "city": "Islamabad", "raw_skills": ["JavaScript", "AWS", "python ", "Excel"], "resume_text": "Candidate with experience in JavaScript, AWS, python , Excel.", "years_exp": 0}
+{"candidate_id": "C257", "city": "Peshawar", "raw_skills": ["Excel", "Docker", "AWS", "Java", "Python"], "resume_text": "Candidate with experience in Excel, Docker, AWS, Java, Python.", "years_exp": 5}
+{"candidate_id": "C258", "city": "Peshawar", "raw_skills": ["AWS"], "resume_text": "Candidate with experience in AWS.", "years_exp": 8}
+{"candidate_id": "C259", "city": "Karachi", "raw_skills": ["Docker", "Python", "SQL"], "resume_text": "Candidate with experience in Docker, Python, SQL.", "years_exp": 1}
+{"candidate_id": "C260", "city": "Islamabad", "raw_skills": ["AWS", "Docker", "python ", "SQL", "JavaScript", "Python"], "resume_text": "Candidate with experience in AWS, Docker, python , SQL, JavaScript, Python.", "years_exp": 2}
+{"candidate_id": "C261", "city": "Lahore", "raw_skills": ["JavaScript", "AWS", "Machine Learning", "Java", "Docker", "React"], "resume_text": "Candidate with experience in JavaScript, AWS, Machine Learning, Java, Docker, React.", "years_exp": 0}
+{"candidate_id": "C262", "city": "Lahore", "raw_skills": ["Python", "NodeJS", "Node.js", "Docker"], "resume_text": "Candidate with experience in Python, NodeJS, Node.js, Docker.", "years_exp": 5}
+{"candidate_id": "C263", "city": "Peshawar", "raw_skills": ["NodeJS", "Excel", "React"], "resume_text": "Candidate with experience in NodeJS, Excel, React.", "years_exp": 1}
+{"candidate_id": "C264", "city": "Karachi", "raw_skills": ["Node.js", "NodeJS", "SQL", "Python", "Java", "JavaScript"], "resume_text": "Candidate with experience in Node.js, NodeJS, SQL, Python, Java, JavaScript.", "years_exp": 3}
+{"candidate_id": "C265", "city": "Lahore", "raw_skills": ["React", "Machine Learning", "Docker", "SQL"], "resume_text": "Candidate with experience in React, Machine Learning, Docker, SQL.", "years_exp": 2}
+{"candidate_id": "C266", "city": "Peshawar", "raw_skills": ["SQL", "Excel", "NodeJS", "python "], "resume_text": "Candidate with experience in SQL, Excel, NodeJS, python .", "years_exp": 0}
+{"candidate_id": "C267", "city": "Karachi", "raw_skills": ["JavaScript", "Excel", "NodeJS", "SQL", "python "], "resume_text": "Candidate with experience in JavaScript, Excel, NodeJS, SQL, python .", "years_exp": 1}
+{"candidate_id": "C268", "city": "Peshawar", "raw_skills": ["NodeJS", "Machine Learning", "Java"], "resume_text": "Candidate with experience in NodeJS, Machine Learning, Java.", "years_exp": 0}
+{"candidate_id": "C269", "city": "Peshawar", "raw_skills": ["SQL", "Machine Learning", "Python", "Docker"], "resume_text": "Candidate with experience in SQL, Machine Learning, Python, Docker.", "years_exp": 1}
+{"candidate_id": "C270", "city": "Peshawar", "raw_skills": ["python "], "resume_text": "Candidate with experience in python .", "years_exp": 1}
+{"candidate_id": "C271", "city": "Lahore", "raw_skills": ["AWS", "JavaScript", "Python", "Docker", "Machine Learning", "Java"], "resume_text": "Candidate with experience in AWS, JavaScript, Python, Docker, Machine Learning, Java.", "years_exp": 0}
+{"candidate_id": "C272", "city": "Peshawar", "raw_skills": ["SQL", "Docker", "React", "Python", "JavaScript", "AWS"], "resume_text": "Candidate with experience in SQL, Docker, React, Python, JavaScript, AWS.", "years_exp": 8}
+{"candidate_id": "C273", "city": "Lahore", "raw_skills": ["Machine Learning", "python ", "Java"], "resume_text": "Candidate with experience in Machine Learning, python , Java.", "years_exp": 2}
+{"candidate_id": "C274", "city": "Karachi", "raw_skills": ["SQL", "AWS", "NodeJS", "Node.js"], "resume_text": "Candidate with experience in SQL, AWS, NodeJS, Node.js.", "years_exp": 0}
+{"candidate_id": "C275", "city": "Peshawar", "raw_skills": ["Machine Learning", "Excel"], "resume_text": "Candidate with experience in Machine Learning, Excel.", "years_exp": 5}
+{"candidate_id": "C276", "city": "Islamabad", "raw_skills": ["NodeJS"], "resume_text": "Candidate with experience in NodeJS.", "years_exp": 3}
+{"candidate_id": "C277", "city": "Peshawar", "raw_skills": ["Java", "NodeJS"], "resume_text": "Candidate with experience in Java, NodeJS.", "years_exp": 0}
+{"candidate_id": "C278", "city": "Lahore", "raw_skills": ["python ", "Machine Learning"], "resume_text": "Candidate with experience in python , Machine Learning.", "years_exp": 5}
+{"candidate_id": "C279", "city": "Karachi", "raw_skills": ["python ", "AWS", "SQL", "Java"], "resume_text": "Candidate with experience in python , AWS, SQL, Java.", "years_exp": 2}
+{"candidate_id": "C280", "city": "Islamabad", "raw_skills": ["NodeJS", "JavaScript", "AWS"], "resume_text": "Candidate with experience in NodeJS, JavaScript, AWS.", "years_exp": 2}
+{"candidate_id": "C281", "city": "Lahore", "raw_skills": ["Node.js"], "resume_text": "Candidate with experience in Node.js.", "years_exp": 0}
+{"candidate_id": "C282", "city": "Peshawar", "raw_skills": ["Python", "SQL", "Excel", "AWS"], "resume_text": "Candidate with experience in Python, SQL, Excel, AWS.", "years_exp": 5}
+{"candidate_id": "C283", "city": "Peshawar", "raw_skills": ["JavaScript", "Java", "python ", "AWS", "NodeJS"], "resume_text": "Candidate with experience in JavaScript, Java, python , AWS, NodeJS.", "years_exp": 8}
+{"candidate_id": "C284", "city": "Islamabad", "raw_skills": ["Machine Learning", "Excel", "React", "Java", "python ", "Docker"], "resume_text": "Candidate with experience in Machine Learning, Excel, React, Java, python , Docker.", "years_exp": 2}
+{"candidate_id": "C285", "city": "Lahore", "raw_skills": ["Machine Learning", "AWS", "Excel", "SQL"], "resume_text": "Candidate with experience in Machine Learning, AWS, Excel, SQL.", "years_exp": 5}
+{"candidate_id": "C286", "city": "Karachi", "raw_skills": ["AWS", "Java", "JavaScript", "Docker", "React"], "resume_text": "Candidate with experience in AWS, Java, JavaScript, Docker, React.", "years_exp": 5}
+{"candidate_id": "C287", "city": "Lahore", "raw_skills": ["JavaScript", "NodeJS", "Docker", "Java", "SQL"], "resume_text": "Candidate with experience in JavaScript, NodeJS, Docker, Java, SQL.", "years_exp": 1}
+{"candidate_id": "C288", "city": "Lahore", "raw_skills": ["NodeJS", "python ", "Docker", "Node.js", "Java"], "resume_text": "Candidate with experience in NodeJS, python , Docker, Node.js, Java.", "years_exp": 2}
+{"candidate_id": "C289", "city": "Lahore", "raw_skills": ["Excel", "python ", "Docker", "JavaScript", "Java"], "resume_text": "Candidate with experience in Excel, python , Docker, JavaScript, Java.", "years_exp": 3}
+{"candidate_id": "C290", "city": "Karachi", "raw_skills": ["Java", "SQL", "Docker", "Python", "Excel", "Machine Learning"], "resume_text": "Candidate with experience in Java, SQL, Docker, Python, Excel, Machine Learning.", "years_exp": 8}
+{"candidate_id": "C291", "city": "Peshawar", "raw_skills": ["NodeJS", "AWS", "Node.js", "React", "Python"], "resume_text": "Candidate with experience in NodeJS, AWS, Node.js, React, Python.", "years_exp": 5}
+{"candidate_id": "C292", "city": "Peshawar", "raw_skills": ["NodeJS", "AWS", "Docker", "Machine Learning", "Node.js"], "resume_text": "Candidate with experience in NodeJS, AWS, Docker, Machine Learning, Node.js.", "years_exp": 1}
+{"candidate_id": "C293", "city": "Karachi", "raw_skills": ["Docker"], "resume_text": "Candidate with experience in Docker.", "years_exp": 0}
+{"candidate_id": "C294", "city": "Lahore", "raw_skills": ["Machine Learning", "Docker", "Node.js", "SQL"], "resume_text": "Candidate with experience in Machine Learning, Docker, Node.js, SQL.", "years_exp": 1}
+{"candidate_id": "C295", "city": "Karachi", "raw_skills": ["SQL", "Docker", "React", "JavaScript", "AWS", "NodeJS"], "resume_text": "Candidate with experience in SQL, Docker, React, JavaScript, AWS, NodeJS.", "years_exp": 1}
+{"candidate_id": "C296", "city": "Lahore", "raw_skills": ["python ", "NodeJS", "Machine Learning", "Node.js"], "resume_text": "Candidate with experience in python , NodeJS, Machine Learning, Node.js.", "years_exp": 0}
+{"candidate_id": "C297", "city": "Lahore", "raw_skills": ["React", "Java", "Docker"], "resume_text": "Candidate with experience in React, Java, Docker.", "years_exp": 8}
+{"candidate_id": "C298", "city": "Islamabad", "raw_skills": ["SQL", "Java"], "resume_text": "Candidate with experience in SQL, Java.", "years_exp": 0}
+{"candidate_id": "C299", "city": "Peshawar", "raw_skills": ["Machine Learning", "Excel"], "resume_text": "Candidate with experience in Machine Learning, Excel.", "years_exp": 2}
+{"candidate_id": "C300", "city": "Peshawar", "raw_skills": ["Machine Learning", "Python", "python "], "resume_text": "Candidate with experience in Machine Learning, Python, python .", "years_exp": 2}
